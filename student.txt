@@ -1,0 +1,5 @@
+Ali,20,15
+Sara,19,8
+Youcef,22,18
+Bilal,21,-3
+Amine,18,25
